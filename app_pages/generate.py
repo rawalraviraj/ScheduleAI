@@ -106,9 +106,14 @@ if active_alg and active_alg in st.session_state["solutions"]:
 
     if sol.assignments:
         st.subheader("Weekly timetable", anchor=False)
+        view_options = (
+            ["Student Group", "Professor", "Classroom"]
+            if ds.institution_mode == "simple"
+            else ["Student Group", "Professor", "Classroom", "Department"]
+        )
         view_mode = st.segmented_control(
             "View timetable by",
-            ["Student Group", "Professor", "Classroom", "Department"],
+            view_options,
             default="Student Group",
         )
 

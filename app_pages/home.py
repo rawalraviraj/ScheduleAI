@@ -39,6 +39,28 @@ with st.container(border=True):
         st.success("Loaded Large University Demo.", icon=":material/check_circle:")
 
 ds = st.session_state["dataset"]
+
+with st.container(border=True):
+    st.subheader("Institution mode", anchor=False)
+    mode_options = {
+        "Simple (School / Single Dept)": "simple",
+        "Multi-Department (Cross-Department)": "multi_department",
+    }
+    current_label = (
+        "Simple (School / Single Dept)"
+        if ds.institution_mode == "simple"
+        else "Multi-Department (Cross-Department)"
+    )
+    chosen_mode_label = st.segmented_control(
+        "Select scheduling mode",
+        list(mode_options.keys()),
+        default=current_label,
+        help="Simple mode treats the institution as a single school/department without department fields. Multi-Department allows teachers to teach across departments.",
+    )
+    if chosen_mode_label and mode_options[chosen_mode_label] != ds.institution_mode:
+        ds.institution_mode = mode_options[chosen_mode_label]
+        st.rerun()
+
 sessions = expand_sessions(ds)
 total_periods = sum(s.duration for s in sessions)
 

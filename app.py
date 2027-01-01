@@ -41,8 +41,14 @@ with st.sidebar:
     sessions = expand_sessions(ds)
     st.caption("Active dataset")
     st.markdown(f"**{ds.name}**")
+    mode_label = (
+        "Simple (School / Single Dept)"
+        if ds.institution_mode == "simple"
+        else "Multi-Department (Cross-Dept)"
+    )
+    st.caption(f"Mode: {mode_label}")
     st.caption(
-        f"{len(ds.teachers)} professors · {len(ds.student_groups)} groups · "
+        f"{len(ds.teachers)} teachers · {len(ds.student_groups)} groups · "
         f"{len(ds.classrooms)} rooms · {len(sessions)} sessions/wk"
     )
     if st.session_state["active_algorithm"]:

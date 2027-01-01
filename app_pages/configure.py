@@ -25,6 +25,24 @@ st.caption(
 )
 
 ds: ProblemDataset = st.session_state["dataset"]
+is_simple = ds.institution_mode == "simple"
+
+mode_options = {
+    "Simple (School / Single Dept)": "simple",
+    "Multi-Department (Cross-Department)": "multi_department",
+}
+current_mode_label = (
+    "Simple (School / Single Dept)" if is_simple else "Multi-Department (Cross-Department)"
+)
+selected_mode_label = st.segmented_control(
+    "Institution mode",
+    list(mode_options.keys()),
+    default=current_mode_label,
+    help="Simple mode hides department complexity for schools. Multi-Department mode enables cross-department teaching.",
+)
+if selected_mode_label and mode_options[selected_mode_label] != ds.institution_mode:
+    ds.institution_mode = mode_options[selected_mode_label]
+    st.rerun()
 
 tab_teachers, tab_rooms, tab_groups, tab_subjects, tab_assign, tab_time, tab_io = st.tabs(
     [
@@ -39,18 +57,18 @@ tab_teachers, tab_rooms, tab_groups, tab_subjects, tab_assign, tab_time, tab_io 
 )
 
 with tab_teachers:
-    t_df = pd.DataFrame(
-        [
-            {
-                "id": t.id,
-                "name": t.name,
-                "department": t.department,
-                "unavailable_slots": ";".join(f"{d}:{p}" for d, p in t.unavailable_slots),
-                "preferred_slots": ";".join(f"{d}:{p}" for d, p in t.preferred_slots),
-            }
-            for t in ds.teachers
-        ]
-    )
+    t_rows = []
+    for t in ds.teachers:
+        row_dict = {
+            "id": t.id,
+            "name": t.name,
+            "unavailable_slots": ";".join(f"{d}:{p}" for d, p in t.unavailable_slots),
+            "preferred_slots": ";".join(f"{d}:{p}" for d, p in t.preferred_slots),
+        }
+        if not is_simple:
+            row_dict["department"] = t.department
+        t_rows.append(row_dict)
+    t_df = pd.DataFrame(t_rows)
     edited_t = st.data_editor(
         t_df,
         num_rows="dynamic",
@@ -103,7 +121,15 @@ with tab_rooms:
             st.error(f"Could not save classrooms: {exc}", title="Validation error")
 
 with tab_groups:
-    g_df = pd.DataFrame([g.model_dump() for g in ds.student_groups])
+    g_rows = [
+        (
+            {k: v for k, v in g.model_dump().items() if k != "department"}
+            if is_simple
+            else g.model_dump()
+        )
+        for g in ds.student_groups
+    ]
+    g_df = pd.DataFrame(g_rows)
     edited_g = st.data_editor(
         g_df,
         num_rows="dynamic",
@@ -130,7 +156,15 @@ with tab_groups:
             st.error(f"Could not save student groups: {exc}", title="Validation error")
 
 with tab_subjects:
-    s_df = pd.DataFrame([s.model_dump() for s in ds.subjects])
+    s_rows = [
+        (
+            {k: v for k, v in s.model_dump().items() if k != "department"}
+            if is_simple
+            else s.model_dump()
+        )
+        for s in ds.subjects
+    ]
+    s_df = pd.DataFrame(s_rows)
     edited_s = st.data_editor(
         s_df,
         num_rows="dynamic",

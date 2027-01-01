@@ -7,6 +7,7 @@ from typing import Any, Literal
 from pydantic import BaseModel, Field, model_validator
 
 SolverStatus = Literal["OPTIMAL", "FEASIBLE", "INFEASIBLE", "TIMEOUT", "PARTIAL"]
+InstitutionMode = Literal["simple", "multi_department"]
 DomainValue = tuple[int, int, str]  # (day_idx, start_period_idx, room_id)
 
 
@@ -104,6 +105,7 @@ class ProblemDataset(BaseModel):
 
     name: str
     description: str = ""
+    institution_mode: InstitutionMode = "simple"
     time_config: TimeSlotConfig = Field(default_factory=TimeSlotConfig)
     teachers: list[Teacher]
     classrooms: list[Classroom]
