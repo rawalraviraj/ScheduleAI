@@ -1,0 +1,166 @@
+{
+  "name": "Small University Demo (AI & Data Science)",
+  "description": "4 professors, 2 MSc student groups, 3 rooms (including 1 Computer Lab), 18 sessions (23 teaching periods/week).",
+  "time_config": {
+    "days": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+    "periods_per_day": 7,
+    "period_labels": [
+      "09:00-10:00",
+      "10:00-11:00",
+      "11:00-12:00",
+      "12:00-13:00",
+      "13:00-14:00",
+      "14:00-15:00",
+      "15:00-16:00"
+    ],
+    "break_periods": [3]
+  },
+  "teachers": [
+    {
+      "id": "T01",
+      "name": "Prof. Sharma",
+      "department": "AI & ML",
+      "unavailable_slots": [[0, 6], [4, 6]],
+      "preferred_slots": [[0, 0], [0, 1], [1, 0], [1, 1], [2, 0], [3, 0], [4, 0]],
+      "preferred_rooms": ["R101"]
+    },
+    {
+      "id": "T02",
+      "name": "Prof. Patel",
+      "department": "Statistics",
+      "unavailable_slots": [[4, 4], [4, 5], [4, 6]],
+      "preferred_slots": [[0, 1], [1, 1], [2, 1], [3, 1]],
+      "preferred_rooms": ["R102"]
+    },
+    {
+      "id": "T03",
+      "name": "Prof. Shah",
+      "department": "Deep Learning",
+      "unavailable_slots": [[0, 0], [0, 1]],
+      "preferred_slots": [[1, 4], [1, 5], [2, 4], [2, 5]],
+      "preferred_rooms": ["LAB01"]
+    },
+    {
+      "id": "T04",
+      "name": "Dr. Nair",
+      "department": "NLP & Systems",
+      "unavailable_slots": [[2, 6], [3, 6]],
+      "preferred_slots": [[0, 4], [0, 5], [3, 4], [3, 5]],
+      "preferred_rooms": []
+    }
+  ],
+  "classrooms": [
+    {
+      "id": "R101",
+      "name": "Room 101 (Main Lecture)",
+      "capacity": 45,
+      "room_type": "Lecture"
+    },
+    {
+      "id": "R102",
+      "name": "Room 102 (Seminar Hall)",
+      "capacity": 35,
+      "room_type": "Lecture"
+    },
+    {
+      "id": "LAB01",
+      "name": "AI Compute Lab 01",
+      "capacity": 32,
+      "room_type": "Computer Lab"
+    }
+  ],
+  "student_groups": [
+    {
+      "id": "G01",
+      "name": "MSc AI/ML — Sem 2",
+      "department": "AI & ML",
+      "semester": 2,
+      "student_count": 30
+    },
+    {
+      "id": "G02",
+      "name": "MSc Data Science — Sem 2",
+      "department": "Data Science",
+      "semester": 2,
+      "student_count": 26
+    }
+  ],
+  "subjects": [
+    {
+      "id": "SUB_ML",
+      "name": "Machine Learning",
+      "department": "AI & ML",
+      "weekly_sessions": 3,
+      "session_duration": 1,
+      "room_type": "Lecture"
+    },
+    {
+      "id": "SUB_STATS",
+      "name": "Statistical Inference",
+      "department": "Statistics",
+      "weekly_sessions": 3,
+      "session_duration": 1,
+      "room_type": "Lecture"
+    },
+    {
+      "id": "SUB_DL",
+      "name": "Deep Learning",
+      "department": "Deep Learning",
+      "weekly_sessions": 2,
+      "session_duration": 1,
+      "room_type": "Lecture"
+    },
+    {
+      "id": "SUB_NLP",
+      "name": "Natural Language Processing",
+      "department": "NLP & Systems",
+      "weekly_sessions": 2,
+      "session_duration": 1,
+      "room_type": "Lecture"
+    },
+    {
+      "id": "SUB_PY",
+      "name": "Python for Data Systems",
+      "department": "NLP & Systems",
+      "weekly_sessions": 2,
+      "session_duration": 1,
+      "room_type": "Lecture"
+    },
+    {
+      "id": "SUB_ML_LAB",
+      "name": "ML Practical Lab",
+      "department": "AI & ML",
+      "weekly_sessions": 1,
+      "session_duration": 2,
+      "room_type": "Computer Lab"
+    },
+    {
+      "id": "SUB_DL_LAB",
+      "name": "DL Practical Lab",
+      "department": "Deep Learning",
+      "weekly_sessions": 1,
+      "session_duration": 2,
+      "room_type": "Computer Lab"
+    },
+    {
+      "id": "SUB_NLP_LAB",
+      "name": "NLP Practical Lab",
+      "department": "NLP & Systems",
+      "weekly_sessions": 1,
+      "session_duration": 2,
+      "room_type": "Computer Lab"
+    }
+  ],
+  "assignments": [
+    {"id": "A01", "teacher_id": "T01", "subject_id": "SUB_ML", "group_id": "G01"},
+    {"id": "A02", "teacher_id": "T02", "subject_id": "SUB_STATS", "group_id": "G01"},
+    {"id": "A03", "teacher_id": "T03", "subject_id": "SUB_DL", "group_id": "G01"},
+    {"id": "A04", "teacher_id": "T04", "subject_id": "SUB_NLP", "group_id": "G01"},
+    {"id": "A05", "teacher_id": "T01", "subject_id": "SUB_ML_LAB", "group_id": "G01"},
+    {"id": "A06", "teacher_id": "T03", "subject_id": "SUB_DL_LAB", "group_id": "G01"},
+    {"id": "A07", "teacher_id": "T01", "subject_id": "SUB_ML", "group_id": "G02"},
+    {"id": "A08", "teacher_id": "T02", "subject_id": "SUB_STATS", "group_id": "G02"},
+    {"id": "A09", "teacher_id": "T04", "subject_id": "SUB_PY", "group_id": "G02"},
+    {"id": "A10", "teacher_id": "T04", "subject_id": "SUB_NLP_LAB", "group_id": "G02"}
+  ]
+}

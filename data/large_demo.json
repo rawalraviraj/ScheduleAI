@@ -1,0 +1,1196 @@
+{
+  "name": "Large University Demo",
+  "description": "20 professors, 8 student groups, 12 classrooms (4 labs), ~160 teaching periods/week.",
+  "time_config": {
+    "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "periods_per_day": 7,
+    "period_labels": [
+      "09:00-10:00",
+      "10:00-11:00",
+      "11:00-12:00",
+      "12:00-13:00",
+      "13:00-14:00",
+      "14:00-15:00",
+      "15:00-16:00"
+    ],
+    "break_periods": [
+      3
+    ]
+  },
+  "teachers": [
+    {
+      "id": "T01",
+      "name": "Prof. Faculty 01",
+      "department": "AI & ML",
+      "unavailable_slots": [
+        [
+          0,
+          6
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "preferred_slots": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "preferred_rooms": []
+    },
+    {
+      "id": "T02",
+      "name": "Prof. Faculty 02",
+      "department": "Data Science",
+      "unavailable_slots": [
+        [
+          1,
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "preferred_slots": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "preferred_rooms": []
+    },
+    {
+      "id": "T03",
+      "name": "Prof. Faculty 03",
+      "department": "Systems",
+      "unavailable_slots": [
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "preferred_slots": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "preferred_rooms": []
+    },
+    {
+      "id": "T04",
+      "name": "Prof. Faculty 04",
+      "department": "Mathematics",
+      "unavailable_slots": [
+        [
+          3,
+          6
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "preferred_slots": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "preferred_rooms": []
+    },
+    {
+      "id": "T05",
+      "name": "Prof. Faculty 05",
+      "department": "AI & ML",
+      "unavailable_slots": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "preferred_slots": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "preferred_rooms": []
+    },
+    {
+      "id": "T06",
+      "name": "Prof. Faculty 06",
+      "department": "Data Science",
+      "unavailable_slots": [
+        [
+          0,
+          6
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "preferred_slots": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "preferred_rooms": []
+    },
+    {
+      "id": "T07",
+      "name": "Prof. Faculty 07",
+      "department": "Systems",
+      "unavailable_slots": [
+        [
+          1,
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "preferred_slots": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "preferred_rooms": []
+    },
+    {
+      "id": "T08",
+      "name": "Prof. Faculty 08",
+      "department": "Mathematics",
+      "unavailable_slots": [
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "preferred_slots": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "preferred_rooms": []
+    },
+    {
+      "id": "T09",
+      "name": "Prof. Faculty 09",
+      "department": "AI & ML",
+      "unavailable_slots": [
+        [
+          3,
+          6
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "preferred_slots": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "preferred_rooms": []
+    },
+    {
+      "id": "T10",
+      "name": "Prof. Faculty 10",
+      "department": "Data Science",
+      "unavailable_slots": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "preferred_slots": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "preferred_rooms": []
+    },
+    {
+      "id": "T11",
+      "name": "Prof. Faculty 11",
+      "department": "Systems",
+      "unavailable_slots": [
+        [
+          0,
+          6
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "preferred_slots": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "preferred_rooms": []
+    },
+    {
+      "id": "T12",
+      "name": "Prof. Faculty 12",
+      "department": "Mathematics",
+      "unavailable_slots": [
+        [
+          1,
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "preferred_slots": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "preferred_rooms": []
+    },
+    {
+      "id": "T13",
+      "name": "Prof. Faculty 13",
+      "department": "AI & ML",
+      "unavailable_slots": [
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "preferred_slots": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "preferred_rooms": []
+    },
+    {
+      "id": "T14",
+      "name": "Prof. Faculty 14",
+      "department": "Data Science",
+      "unavailable_slots": [
+        [
+          3,
+          6
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "preferred_slots": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "preferred_rooms": []
+    },
+    {
+      "id": "T15",
+      "name": "Prof. Faculty 15",
+      "department": "Systems",
+      "unavailable_slots": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "preferred_slots": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "preferred_rooms": []
+    },
+    {
+      "id": "T16",
+      "name": "Prof. Faculty 16",
+      "department": "Mathematics",
+      "unavailable_slots": [
+        [
+          0,
+          6
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "preferred_slots": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "preferred_rooms": []
+    },
+    {
+      "id": "T17",
+      "name": "Prof. Faculty 17",
+      "department": "AI & ML",
+      "unavailable_slots": [
+        [
+          1,
+          6
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "preferred_slots": [
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "preferred_rooms": []
+    },
+    {
+      "id": "T18",
+      "name": "Prof. Faculty 18",
+      "department": "Data Science",
+      "unavailable_slots": [
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "preferred_slots": [
+        [
+          3,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "preferred_rooms": []
+    },
+    {
+      "id": "T19",
+      "name": "Prof. Faculty 19",
+      "department": "Systems",
+      "unavailable_slots": [
+        [
+          3,
+          6
+        ],
+        [
+          0,
+          6
+        ]
+      ],
+      "preferred_slots": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "preferred_rooms": []
+    },
+    {
+      "id": "T20",
+      "name": "Prof. Faculty 20",
+      "department": "Mathematics",
+      "unavailable_slots": [
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          6
+        ]
+      ],
+      "preferred_slots": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "preferred_rooms": []
+    }
+  ],
+  "classrooms": [
+    {
+      "id": "R101",
+      "name": "Lecture Hall 101",
+      "capacity": 55,
+      "room_type": "Lecture"
+    },
+    {
+      "id": "R102",
+      "name": "Lecture Hall 102",
+      "capacity": 45,
+      "room_type": "Lecture"
+    },
+    {
+      "id": "R103",
+      "name": "Lecture Hall 103",
+      "capacity": 55,
+      "room_type": "Lecture"
+    },
+    {
+      "id": "R104",
+      "name": "Lecture Hall 104",
+      "capacity": 45,
+      "room_type": "Lecture"
+    },
+    {
+      "id": "R105",
+      "name": "Lecture Hall 105",
+      "capacity": 55,
+      "room_type": "Lecture"
+    },
+    {
+      "id": "R106",
+      "name": "Lecture Hall 106",
+      "capacity": 45,
+      "room_type": "Lecture"
+    },
+    {
+      "id": "R107",
+      "name": "Lecture Hall 107",
+      "capacity": 55,
+      "room_type": "Lecture"
+    },
+    {
+      "id": "R108",
+      "name": "Lecture Hall 108",
+      "capacity": 45,
+      "room_type": "Lecture"
+    },
+    {
+      "id": "LAB01",
+      "name": "Compute Lab 01",
+      "capacity": 40,
+      "room_type": "Computer Lab"
+    },
+    {
+      "id": "LAB02",
+      "name": "Compute Lab 02",
+      "capacity": 40,
+      "room_type": "Computer Lab"
+    },
+    {
+      "id": "LAB03",
+      "name": "Compute Lab 03",
+      "capacity": 40,
+      "room_type": "Computer Lab"
+    },
+    {
+      "id": "LAB04",
+      "name": "Compute Lab 04",
+      "capacity": 40,
+      "room_type": "Computer Lab"
+    }
+  ],
+  "student_groups": [
+    {
+      "id": "G01",
+      "name": "Cohort AI & ML S1",
+      "department": "AI & ML",
+      "semester": 1,
+      "student_count": 30
+    },
+    {
+      "id": "G02",
+      "name": "Cohort Data Science S2",
+      "department": "Data Science",
+      "semester": 2,
+      "student_count": 35
+    },
+    {
+      "id": "G03",
+      "name": "Cohort Systems S3",
+      "department": "Systems",
+      "semester": 3,
+      "student_count": 40
+    },
+    {
+      "id": "G04",
+      "name": "Cohort Mathematics S4",
+      "department": "Mathematics",
+      "semester": 4,
+      "student_count": 30
+    },
+    {
+      "id": "G05",
+      "name": "Cohort AI & ML S1",
+      "department": "AI & ML",
+      "semester": 1,
+      "student_count": 35
+    },
+    {
+      "id": "G06",
+      "name": "Cohort Data Science S2",
+      "department": "Data Science",
+      "semester": 2,
+      "student_count": 40
+    },
+    {
+      "id": "G07",
+      "name": "Cohort Systems S3",
+      "department": "Systems",
+      "semester": 3,
+      "student_count": 30
+    },
+    {
+      "id": "G08",
+      "name": "Cohort Mathematics S4",
+      "department": "Mathematics",
+      "semester": 4,
+      "student_count": 35
+    }
+  ],
+  "subjects": [
+    {
+      "id": "SUB_ML",
+      "name": "Machine Learning",
+      "department": "AI & ML",
+      "weekly_sessions": 3,
+      "session_duration": 1,
+      "room_type": "Lecture"
+    },
+    {
+      "id": "SUB_STAT",
+      "name": "Applied Statistics",
+      "department": "Mathematics",
+      "weekly_sessions": 3,
+      "session_duration": 1,
+      "room_type": "Lecture"
+    },
+    {
+      "id": "SUB_ALG",
+      "name": "Algorithms & Optimization",
+      "department": "Systems",
+      "weekly_sessions": 3,
+      "session_duration": 1,
+      "room_type": "Lecture"
+    },
+    {
+      "id": "SUB_DB",
+      "name": "Distributed Databases",
+      "department": "Systems",
+      "weekly_sessions": 3,
+      "session_duration": 1,
+      "room_type": "Lecture"
+    },
+    {
+      "id": "SUB_DL",
+      "name": "Deep Learning",
+      "department": "AI & ML",
+      "weekly_sessions": 2,
+      "session_duration": 1,
+      "room_type": "Lecture"
+    },
+    {
+      "id": "SUB_NLP",
+      "name": "Natural Language Processing",
+      "department": "Data Science",
+      "weekly_sessions": 2,
+      "session_duration": 1,
+      "room_type": "Lecture"
+    },
+    {
+      "id": "SUB_LAB1",
+      "name": "AI Systems Lab",
+      "department": "AI & ML",
+      "weekly_sessions": 1,
+      "session_duration": 2,
+      "room_type": "Computer Lab"
+    },
+    {
+      "id": "SUB_LAB2",
+      "name": "Data Engineering Lab",
+      "department": "Data Science",
+      "weekly_sessions": 1,
+      "session_duration": 2,
+      "room_type": "Computer Lab"
+    }
+  ],
+  "assignments": [
+    {
+      "id": "A001",
+      "teacher_id": "T01",
+      "subject_id": "SUB_ML",
+      "group_id": "G01",
+      "fixed_slots": []
+    },
+    {
+      "id": "A002",
+      "teacher_id": "T02",
+      "subject_id": "SUB_STAT",
+      "group_id": "G01",
+      "fixed_slots": []
+    },
+    {
+      "id": "A003",
+      "teacher_id": "T03",
+      "subject_id": "SUB_ALG",
+      "group_id": "G01",
+      "fixed_slots": []
+    },
+    {
+      "id": "A004",
+      "teacher_id": "T04",
+      "subject_id": "SUB_DB",
+      "group_id": "G01",
+      "fixed_slots": []
+    },
+    {
+      "id": "A005",
+      "teacher_id": "T05",
+      "subject_id": "SUB_DL",
+      "group_id": "G01",
+      "fixed_slots": []
+    },
+    {
+      "id": "A006",
+      "teacher_id": "T06",
+      "subject_id": "SUB_NLP",
+      "group_id": "G01",
+      "fixed_slots": []
+    },
+    {
+      "id": "A007",
+      "teacher_id": "T07",
+      "subject_id": "SUB_LAB1",
+      "group_id": "G01",
+      "fixed_slots": []
+    },
+    {
+      "id": "A008",
+      "teacher_id": "T08",
+      "subject_id": "SUB_LAB2",
+      "group_id": "G01",
+      "fixed_slots": []
+    },
+    {
+      "id": "A009",
+      "teacher_id": "T03",
+      "subject_id": "SUB_ML",
+      "group_id": "G02",
+      "fixed_slots": []
+    },
+    {
+      "id": "A010",
+      "teacher_id": "T04",
+      "subject_id": "SUB_STAT",
+      "group_id": "G02",
+      "fixed_slots": []
+    },
+    {
+      "id": "A011",
+      "teacher_id": "T05",
+      "subject_id": "SUB_ALG",
+      "group_id": "G02",
+      "fixed_slots": []
+    },
+    {
+      "id": "A012",
+      "teacher_id": "T06",
+      "subject_id": "SUB_DB",
+      "group_id": "G02",
+      "fixed_slots": []
+    },
+    {
+      "id": "A013",
+      "teacher_id": "T07",
+      "subject_id": "SUB_DL",
+      "group_id": "G02",
+      "fixed_slots": []
+    },
+    {
+      "id": "A014",
+      "teacher_id": "T08",
+      "subject_id": "SUB_NLP",
+      "group_id": "G02",
+      "fixed_slots": []
+    },
+    {
+      "id": "A015",
+      "teacher_id": "T09",
+      "subject_id": "SUB_LAB1",
+      "group_id": "G02",
+      "fixed_slots": []
+    },
+    {
+      "id": "A016",
+      "teacher_id": "T10",
+      "subject_id": "SUB_LAB2",
+      "group_id": "G02",
+      "fixed_slots": []
+    },
+    {
+      "id": "A017",
+      "teacher_id": "T05",
+      "subject_id": "SUB_ML",
+      "group_id": "G03",
+      "fixed_slots": []
+    },
+    {
+      "id": "A018",
+      "teacher_id": "T06",
+      "subject_id": "SUB_STAT",
+      "group_id": "G03",
+      "fixed_slots": []
+    },
+    {
+      "id": "A019",
+      "teacher_id": "T07",
+      "subject_id": "SUB_ALG",
+      "group_id": "G03",
+      "fixed_slots": []
+    },
+    {
+      "id": "A020",
+      "teacher_id": "T08",
+      "subject_id": "SUB_DB",
+      "group_id": "G03",
+      "fixed_slots": []
+    },
+    {
+      "id": "A021",
+      "teacher_id": "T09",
+      "subject_id": "SUB_DL",
+      "group_id": "G03",
+      "fixed_slots": []
+    },
+    {
+      "id": "A022",
+      "teacher_id": "T10",
+      "subject_id": "SUB_NLP",
+      "group_id": "G03",
+      "fixed_slots": []
+    },
+    {
+      "id": "A023",
+      "teacher_id": "T11",
+      "subject_id": "SUB_LAB1",
+      "group_id": "G03",
+      "fixed_slots": []
+    },
+    {
+      "id": "A024",
+      "teacher_id": "T12",
+      "subject_id": "SUB_LAB2",
+      "group_id": "G03",
+      "fixed_slots": []
+    },
+    {
+      "id": "A025",
+      "teacher_id": "T07",
+      "subject_id": "SUB_ML",
+      "group_id": "G04",
+      "fixed_slots": []
+    },
+    {
+      "id": "A026",
+      "teacher_id": "T08",
+      "subject_id": "SUB_STAT",
+      "group_id": "G04",
+      "fixed_slots": []
+    },
+    {
+      "id": "A027",
+      "teacher_id": "T09",
+      "subject_id": "SUB_ALG",
+      "group_id": "G04",
+      "fixed_slots": []
+    },
+    {
+      "id": "A028",
+      "teacher_id": "T10",
+      "subject_id": "SUB_DB",
+      "group_id": "G04",
+      "fixed_slots": []
+    },
+    {
+      "id": "A029",
+      "teacher_id": "T11",
+      "subject_id": "SUB_DL",
+      "group_id": "G04",
+      "fixed_slots": []
+    },
+    {
+      "id": "A030",
+      "teacher_id": "T12",
+      "subject_id": "SUB_NLP",
+      "group_id": "G04",
+      "fixed_slots": []
+    },
+    {
+      "id": "A031",
+      "teacher_id": "T13",
+      "subject_id": "SUB_LAB1",
+      "group_id": "G04",
+      "fixed_slots": []
+    },
+    {
+      "id": "A032",
+      "teacher_id": "T14",
+      "subject_id": "SUB_LAB2",
+      "group_id": "G04",
+      "fixed_slots": []
+    },
+    {
+      "id": "A033",
+      "teacher_id": "T09",
+      "subject_id": "SUB_ML",
+      "group_id": "G05",
+      "fixed_slots": []
+    },
+    {
+      "id": "A034",
+      "teacher_id": "T10",
+      "subject_id": "SUB_STAT",
+      "group_id": "G05",
+      "fixed_slots": []
+    },
+    {
+      "id": "A035",
+      "teacher_id": "T11",
+      "subject_id": "SUB_ALG",
+      "group_id": "G05",
+      "fixed_slots": []
+    },
+    {
+      "id": "A036",
+      "teacher_id": "T12",
+      "subject_id": "SUB_DB",
+      "group_id": "G05",
+      "fixed_slots": []
+    },
+    {
+      "id": "A037",
+      "teacher_id": "T13",
+      "subject_id": "SUB_DL",
+      "group_id": "G05",
+      "fixed_slots": []
+    },
+    {
+      "id": "A038",
+      "teacher_id": "T14",
+      "subject_id": "SUB_NLP",
+      "group_id": "G05",
+      "fixed_slots": []
+    },
+    {
+      "id": "A039",
+      "teacher_id": "T15",
+      "subject_id": "SUB_LAB1",
+      "group_id": "G05",
+      "fixed_slots": []
+    },
+    {
+      "id": "A040",
+      "teacher_id": "T16",
+      "subject_id": "SUB_LAB2",
+      "group_id": "G05",
+      "fixed_slots": []
+    },
+    {
+      "id": "A041",
+      "teacher_id": "T11",
+      "subject_id": "SUB_ML",
+      "group_id": "G06",
+      "fixed_slots": []
+    },
+    {
+      "id": "A042",
+      "teacher_id": "T12",
+      "subject_id": "SUB_STAT",
+      "group_id": "G06",
+      "fixed_slots": []
+    },
+    {
+      "id": "A043",
+      "teacher_id": "T13",
+      "subject_id": "SUB_ALG",
+      "group_id": "G06",
+      "fixed_slots": []
+    },
+    {
+      "id": "A044",
+      "teacher_id": "T14",
+      "subject_id": "SUB_DB",
+      "group_id": "G06",
+      "fixed_slots": []
+    },
+    {
+      "id": "A045",
+      "teacher_id": "T15",
+      "subject_id": "SUB_DL",
+      "group_id": "G06",
+      "fixed_slots": []
+    },
+    {
+      "id": "A046",
+      "teacher_id": "T16",
+      "subject_id": "SUB_NLP",
+      "group_id": "G06",
+      "fixed_slots": []
+    },
+    {
+      "id": "A047",
+      "teacher_id": "T17",
+      "subject_id": "SUB_LAB1",
+      "group_id": "G06",
+      "fixed_slots": []
+    },
+    {
+      "id": "A048",
+      "teacher_id": "T18",
+      "subject_id": "SUB_LAB2",
+      "group_id": "G06",
+      "fixed_slots": []
+    },
+    {
+      "id": "A049",
+      "teacher_id": "T13",
+      "subject_id": "SUB_ML",
+      "group_id": "G07",
+      "fixed_slots": []
+    },
+    {
+      "id": "A050",
+      "teacher_id": "T14",
+      "subject_id": "SUB_STAT",
+      "group_id": "G07",
+      "fixed_slots": []
+    },
+    {
+      "id": "A051",
+      "teacher_id": "T15",
+      "subject_id": "SUB_ALG",
+      "group_id": "G07",
+      "fixed_slots": []
+    },
+    {
+      "id": "A052",
+      "teacher_id": "T16",
+      "subject_id": "SUB_DB",
+      "group_id": "G07",
+      "fixed_slots": []
+    },
+    {
+      "id": "A053",
+      "teacher_id": "T17",
+      "subject_id": "SUB_DL",
+      "group_id": "G07",
+      "fixed_slots": []
+    },
+    {
+      "id": "A054",
+      "teacher_id": "T18",
+      "subject_id": "SUB_NLP",
+      "group_id": "G07",
+      "fixed_slots": []
+    },
+    {
+      "id": "A055",
+      "teacher_id": "T19",
+      "subject_id": "SUB_LAB1",
+      "group_id": "G07",
+      "fixed_slots": []
+    },
+    {
+      "id": "A056",
+      "teacher_id": "T20",
+      "subject_id": "SUB_LAB2",
+      "group_id": "G07",
+      "fixed_slots": []
+    },
+    {
+      "id": "A057",
+      "teacher_id": "T15",
+      "subject_id": "SUB_ML",
+      "group_id": "G08",
+      "fixed_slots": []
+    },
+    {
+      "id": "A058",
+      "teacher_id": "T16",
+      "subject_id": "SUB_STAT",
+      "group_id": "G08",
+      "fixed_slots": []
+    },
+    {
+      "id": "A059",
+      "teacher_id": "T17",
+      "subject_id": "SUB_ALG",
+      "group_id": "G08",
+      "fixed_slots": []
+    },
+    {
+      "id": "A060",
+      "teacher_id": "T18",
+      "subject_id": "SUB_DB",
+      "group_id": "G08",
+      "fixed_slots": []
+    },
+    {
+      "id": "A061",
+      "teacher_id": "T19",
+      "subject_id": "SUB_DL",
+      "group_id": "G08",
+      "fixed_slots": []
+    },
+    {
+      "id": "A062",
+      "teacher_id": "T20",
+      "subject_id": "SUB_NLP",
+      "group_id": "G08",
+      "fixed_slots": []
+    },
+    {
+      "id": "A063",
+      "teacher_id": "T01",
+      "subject_id": "SUB_LAB1",
+      "group_id": "G08",
+      "fixed_slots": []
+    },
+    {
+      "id": "A064",
+      "teacher_id": "T02",
+      "subject_id": "SUB_LAB2",
+      "group_id": "G08",
+      "fixed_slots": []
+    }
+  ]
+}
